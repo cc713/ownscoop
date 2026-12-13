@@ -1,5 +1,5 @@
 {
-    "version": "1BAAAB7F",
+    "version": "08D1BA4B",
     "description": "Game translation and modification tool for players",
     "homepage": "https://mtool.app/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.mtool.app/downloadRelease/checkCRC/973a3a067b68fc2f2aaaf5dc53a60bac/v/1/lang/en/file/MTool.zip",
-            "hash": "759fc8674a3a196751d0b83f8dd9f7488100852a2856b21f948dbb3b08de474e",
+            "url": "https://dl.mtool.app/downloadRelease/checkCRC/21f5627a60efe1638caecd86d8ad0db4/v/1/lang/en/file/MTool.zip",
+            "hash": "86f326b126234bb608d278ca121b89cb485e8689119a6c20393658a26984dae8",
             "extract_dir": "MTool"
         }
     },
